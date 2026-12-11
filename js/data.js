@@ -33,11 +33,10 @@ const siteData = {
     title: "Remote sensing and GIS for social impact",
     image: "images/about-portrait.jpg",
     imageAlt: "Han Nguyen portfolio image",
-    text: "My goal is to support environmental stewardship, risk mitigation, and program monitoring and evaluation. I build reliable spatial workflows, geodatabases, and remote sensing analyses to inform responsible nature resource management.",
+    text: "My goal is to advance environmental stewardship, contribute to climate action, and inform responsible natural resource management. I am interested in applying geospatial technology to environmental impact assessment, risk mitigation, and program monitoring and evaluation.",
     highlights: [
-      "GIS, remote sensing, and data visualization",
-      "Research with social and environmental purpose",
-      "Experience across consulting, development, and analytics",
+      "GIS, remote sensing, GeoAI, and data analytics",
+      "Social impact consulting, design thinking, and sustainability reporting",
       "Clear communication for technical and non-technical audiences"
     ],
     readMoreLabel: "Read more",
@@ -52,7 +51,7 @@ const siteData = {
   portfolio: {
     subtitle: "Portfolio",
     title: "Selected projects",
-    filters: ["All", "Remote Sensing", "GIS", "Web mapping", "Research", "Cartography", "Machine Learning", "Deep Learning", "ArcGIS Pro", "ArcGIS Online", "StoryMap", "Field Maps", "Survey123", "Google Earth Engine", "Tableau", "Python", "SQL", "JavaScript", "HTML/CSS", "Leaflet", "Folium", "API"],
+    filters: ["All", "Remote Sensing", "GIS", "Web mapping", "Research", "Machine Learning", "Deep Learning", "ArcGIS Pro", "ArcGIS Online", "StoryMap", "Field Maps", "Survey123", "Google Earth Engine", "Tableau", "Python", "SQL", "JavaScript", "HTML/CSS", "Leaflet", "Folium", "API"],
     items: [
       {
         thumb: "images/elk-creek-restoration.jpg",
@@ -66,9 +65,9 @@ const siteData = {
         thumb: "images/SaddleLake.jpg",
         alt: "GIS suitability analysis for solar farm siting",
         title: "GIS Suitability Analysis for Solar Farm Siting",
-        text: "Integrated technical, legal, and economic constraints in a GIS workflow to identify potential sites for solar farm development in Saddle Lake.",
+        text: "Integrated technical, legal, and economic constraints in a GIS workflow to identify potential sites for solar farm development in Saddle Lake, Alberta.",
         href: "project-2.html",
-        tags: ["GIS","Research", "Cartography", "ArcGIS Pro"]
+        tags: ["GIS","Research", "ArcGIS Pro"]
       },
       {
         thumb: "images/winter-olympics-analysis.jpg",
@@ -106,9 +105,9 @@ const siteData = {
         thumb: "images/Remote_Sensing_4Good.png",
         alt: "Remote Sensing for Good StoryMap",
         title: "Remote Sensing for Good",
-        text: "A StoryMap project using narrative structure, visual curation, and design choices to communicate remote sensing in an accessible way.",
+        text: "An interactive StoryMap exploring the importance of remote sensing to Canada via case studies in environmental monitoring and climate action.",
         href: "project-7.html",
-        tags: ["StoryMap", "Remote Sensing", "Design", "Geospatial Storytelling"]
+        tags: ["StoryMap", "Remote Sensing", "Geospatial Storytelling"]
       },
       {
         thumb: "images/call-volume-analysis.webp",
@@ -124,7 +123,7 @@ const siteData = {
         title: "Bee pollination analysis for canola fields",
         text: "Quantitative and desk research analysis to support client in improving bee health and productivity in Southern Alberta.",
         href: "https://www.datascienceportfol.io/maihan/projects/0",
-        tags: ["Python", "Tableau", "Research"]
+        tags: ["Tableau", "Python", "Research"]
       },
       {
         thumb: "images/Sales-inventory-analysis.webp",

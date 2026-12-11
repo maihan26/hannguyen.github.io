@@ -13,21 +13,20 @@ const projectData = {
   },
 
   intro:
-    "This project presents remote sensing through a StoryMap format that combines spatial content, visual storytelling, and curated graphics. The goal was to make technical ideas more approachable and engaging by shaping them into a clear narrative experience.",
+    "This interactive StoryMap explores the importance of remote sensing to Canada and its role in addressing environmental and social challenges.<br><br>It aims to make remote sensing accessible to a wider audience through real-world case studies, highlighting its contributions to climate action, community resilience, and sustainable development.",
 
   approach:
-    "The StoryMap was developed as a narrative-first project, with attention to structure, pacing, visual hierarchy, and communication flow. The work involved outlining the StoryMap, making design choices, curating graphic elements, and helping synthesize content into a cohesive experience. The project focused on guiding the viewer through key ideas in a way that felt clear, intentional, and visually engaging.<br><br><strong>Role:</strong> StoryMap outlining, design decisions, graphic curation, and key contributor to content development and synthesis<br><strong>Timeframe:</strong> 2026<br><strong>Tools:</strong> ArcGIS StoryMaps, visual design, geospatial storytelling",
+    "Making the case for remote sensing: Introduce the fundamentals, its relevance to Canada, and its contributions to national and global sustainability goals.<br><br>Use case curation: Select Canadian examples that demonstrate the environmental and social benefits.<br><br>Narrative development: Structure each case study around its context, challenges, remote sensing solutions, and impact.<br><br>Visual story-telling: Curate maps, imagery, and multimedia content and develop the StoryMap to communicate scientific concepts and use cases in an accessible way.<br><br><strong>Role:</strong> StoryMap outlining, design decisions, graphic curation, and key contributor to content development and synthesis<br><strong>Timeframe:</strong> 2026<br><strong>Tools:</strong> ArcGIS StoryMaps, visual design, geospatial storytelling",
 
   results: [
-    "Used design and narrative flow to make technical content more accessible",
-    "Curated visual elements to strengthen clarity and engagement",
-    "Synthesized content into a coherent geospatial storytelling experience"
+    "Making remote sensing understandable to non-specialist audiences",
+    "Identifying relevant Canadian applications and connecting geospatial with societal needs"
   ],
 
   embed: {
     enabled: true,
     title: "Interactive StoryMap",
-    description: "Explore the StoryMap directly on this page.",
+    description: "Explore the StoryMap.",
     src: "https://storymaps.arcgis.com/stories/483a1f96d3d34cac8d675f12e699546d"
   },
 
